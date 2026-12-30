@@ -1,4 +1,4 @@
-# Brunox CZ/SK – product catalogue
+# MPO Distribuce s.r.o.
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Brunox CZ/SK – product catalogue is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://mpo-distribuce.cz/
+MPO Distribuce s.r.o. is a distributor of notable brands for the Czech and Slovak markets, offering products such as Wolfcraft, Bruns, ShoulderDolly, Ultragrime and more. The company provides a catalog of items across various categories, serving retailers and end‑customers with quality goods and reliable service throughout the region.
+
+**Areas:** Company · Distributor · Czech Republic · Slovakia · B2B
+
+## MPO Distribuce s.r.o. on APIs.io
+
+Everything profiled for MPO Distribuce s.r.o. is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mpo-distribuce-cz/](https://apis.io/providers/mpo-distribuce-cz/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [MPO Distribuce s.r.o. Košík API](https://apis.io/apis/mpo-distribuce-cz/mpo-distribuce-cz-kosik-api/) — Postupné vkládání zboží do nákupního košíku v B2B portálu. Nic se neodesílá — objednávku si z košíku odešlete ručně na webu. Hodí se, když chcete zboží…
+- [MPO Distribuce s.r.o. Objednávky API](https://apis.io/apis/mpo-distribuce-cz/mpo-distribuce-cz-objednavky-api/) — Zakládání objednávek a zjišťování jejich stavu.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [MPO Distribuce s.r.o. Agentic Access](https://apis.io/agentic-access/mpo-distribuce-cz/mpo-distribuce-cz-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [DryRunOdpoved](https://apis.io/schemas/mpo-distribuce-cz/mpo-distribuce-cz-dry-run-odpoved/)
+- [Kosik](https://apis.io/schemas/mpo-distribuce-cz/mpo-distribuce-cz-kosik/)
+- [KosikVstup](https://apis.io/schemas/mpo-distribuce-cz/mpo-distribuce-cz-kosik-vstup/)
+- [ObjednavkaDetail](https://apis.io/schemas/mpo-distribuce-cz/mpo-distribuce-cz-objednavka-detail/)
+- [ObjednavkaVstup](https://apis.io/schemas/mpo-distribuce-cz/mpo-distribuce-cz-objednavka-vstup/)
+- [ObjednavkaVytvorena](https://apis.io/schemas/mpo-distribuce-cz/mpo-distribuce-cz-objednavka-vytvorena/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Mpo Distribuce Cz Context](https://apis.io/jsonld/mpo-distribuce-cz/mpo-distribuce-cz-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [MPO Distribuce s.r.o. API Rules](https://apis.io/rules/mpo-distribuce-cz/mpo-distribuce-cz-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [MPO Distribuce s.r.o. Authentication](https://apis.io/security/mpo-distribuce-cz/mpo-distribuce-cz-authentication/)
+- [MPO Distribuce s.r.o. Domain Security](https://apis.io/security/mpo-distribuce-cz/mpo-distribuce-cz-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.mpo-distribuce.cz/)
+
+## API Evangelist rating
+
+**Kin Score 39.3** — thin · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 74.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 27.2 |
+| Access clarity | 0.0 |
+
+**Agent readiness 55.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 12.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mpo-distribuce-cz/](https://apis.io/providers/mpo-distribuce-cz/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MPO Distribuce s.r.o.: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/mpo-distribuce-cz/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
